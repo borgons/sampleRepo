@@ -1,0 +1,55 @@
+***** GIT PUSH TO REPOSITORY ***
+
+- git init
+
+- git add .
+
+- git commit -m "adsasdasasd"
+
+- git remote add origin master
+
+- git push -u origin master
+
+
+***** FILE EXIST IN GITHUB BUT IN VSCODE[TEXT EDITOR] ****
+
+- EDIT REPOSITORY
+
+- git pull
+
+***** EDIT A FILE / ADD FILE AND PUSH GITHUB REPOSITORY *****
+
+- git add .
+
+- git commit -m "asdasdasdasd"
+
+- git push
+
+
+****** BRANCHING *************
+
+- git checkout -b feature/login
+- create a login form
+
+- git add .
+
+- git commit -m "asdasddasdsad"
+
+- git push origin feature/secondparagraph
+
+-- PULL REQUEST
+
+- MERGE
+
+- DELETE BRANCHING
+
+
+OR 
+
+-- git switch master
+
+- git pull origin master
+
+- git merge feature/secondparagraph
+
+- git branch -D feature/secondparagraph
