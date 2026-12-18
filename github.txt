@@ -43,8 +43,7 @@
 
 - DELETE BRANCHING
 
-
-OR 
+OR
 
 -- git switch master
 
